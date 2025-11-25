@@ -46,6 +46,11 @@ ENV/
 # AWS
 .aws/
 
+# AWS CDK
+cdk.out/
+*.assets.json
+cdk.context.json
+
 # Logs
 *.log
 logs/
